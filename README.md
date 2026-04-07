@@ -69,10 +69,10 @@ I enjoy building software that combines strong engineering foundations with mode
       <img src="https://img.shields.io/github/languages/top/georgi2012/Project_MMasters?style=flat-square" />
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/georgi2012/Agency"><b>Agency</b></a><br />
-      <sub>ASP.NET Core project for journey and ticket tracking</sub><br /><br />
-      <img src="https://img.shields.io/badge/focus-ASP.NET%20Core%20%7C%20Backend-0d1117?style=flat-square" /><br />
-      <img src="https://img.shields.io/github/languages/top/georgi2012/Agency?style=flat-square" />
+      <a href="https://github.com/georgi2012/AVL_SkipList_Comparison"><b>AVL vs SkipList Comparison</b></a><br />
+      <sub>Advanced structures C++ performance comparison</sub><br /><br />
+      <img src="https://img.shields.io/badge/focus-C%2B%2B%20%7C%20Algorithms-0d1117?style=flat-square" /><br />
+      <img src="https://img.shields.io/github/languages/top/georgi2012/AVL_SkipList_Comparison?style=flat-square" />
     </td>
   </tr>
 </table>
