@@ -1,8 +1,7 @@
 <p align="center">
-  <img src="https://via.placeholder.com/1400x320/0d1117/58a6ff?text=GEORGI+H+%7C+AI+%2B+INVESTING+%2B+FULL-STACK" alt="My cool AI generated banner" width="100%" />
+  <img height="660" alt="GithubBackgroundAIInvest" src="https://github.com/user-attachments/assets/b4d04e97-79c7-4ed4-aef7-5d9cc3b76f7d"
+ alt="My cool AI generated banner" width="100%" />
 </p>
-
-<h1 align="center">Georgi H</h1>
 
 <p align="center">
   <b>AI Team Lead · LLM Projects · Investing Systems · Full Stack Developer</b>
@@ -28,7 +27,7 @@ I’m a **Full Stack Developer and Team Lead** working across backend, frontend,
 My work sits at the intersection of:
 
 - **AI leadership** — leading teams and delivering LLM-based initiatives
-- **Investing & analysis systems** — building practical tools around research, reasoning, and automation
+- **Investing & analysis systems as a hobby** — building practical tools around research, reasoning, and automation
 - **Full-stack product development** — shipping reliable applications with **.NET**, **Angular**, and **Azure**
 
 I enjoy building software that combines strong engineering foundations with modern AI capabilities.
@@ -53,14 +52,12 @@ I enjoy building software that combines strong engineering foundations with mode
       <a href="https://github.com/georgi2012/InvestingAgent"><b>InvestingAgent</b></a><br />
       <sub>Local AI investment analysis app with a multi-agent pipeline</sub><br /><br />
       <img src="https://img.shields.io/badge/focus-AI%20%7C%20Investing%20%7C%20Agents-0d1117?style=flat-square" /><br />
-      <img src="https://img.shields.io/github/stars/georgi2012/InvestingAgent?style=flat-square&label=stars" />
       <img src="https://img.shields.io/github/languages/top/georgi2012/InvestingAgent?style=flat-square" />
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/georgi2012/MCP-Server-Security-Integration"><b>MCP-Server-Security-Integration</b></a><br />
       <sub>MCP server implementation with auth, tests, docker, build, and more</sub><br /><br />
       <img src="https://img.shields.io/badge/focus-MCP%20%7C%20Security%20%7C%20Backend-0d1117?style=flat-square" /><br />
-      <img src="https://img.shields.io/github/stars/georgi2012/MCP-Server-Security-Integration?style=flat-square&label=stars" />
       <img src="https://img.shields.io/github/languages/top/georgi2012/MCP-Server-Security-Integration?style=flat-square" />
     </td>
   </tr>
@@ -69,14 +66,12 @@ I enjoy building software that combines strong engineering foundations with mode
       <a href="https://github.com/georgi2012/Project_MMasters"><b>Project_MMasters</b></a><br />
       <sub>.NET Core and Angular API project for an online browser collector game</sub><br /><br />
       <img src="https://img.shields.io/badge/focus-.NET%20%7C%20Angular%20%7C%20Full--Stack-0d1117?style=flat-square" /><br />
-      <img src="https://img.shields.io/github/stars/georgi2012/Project_MMasters?style=flat-square&label=stars" />
       <img src="https://img.shields.io/github/languages/top/georgi2012/Project_MMasters?style=flat-square" />
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/georgi2012/Agency"><b>Agency</b></a><br />
       <sub>ASP.NET Core project for journey and ticket tracking</sub><br /><br />
       <img src="https://img.shields.io/badge/focus-ASP.NET%20Core%20%7C%20Backend-0d1117?style=flat-square" /><br />
-      <img src="https://img.shields.io/github/stars/georgi2012/Agency?style=flat-square&label=stars" />
       <img src="https://img.shields.io/github/languages/top/georgi2012/Agency?style=flat-square" />
     </td>
   </tr>
